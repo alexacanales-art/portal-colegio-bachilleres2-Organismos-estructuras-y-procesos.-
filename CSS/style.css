@@ -1,0 +1,80 @@
+.iza{
+    color: darkcyan;
+    font-size: 1em;
+    font-family: cursive,sans-serif;
+    }
+.Presentación{
+    color: cadetblue;
+    font-size: 1em;
+    font-family: cursive,sans-serif
+    }
+.Hobbies{
+    color: darkgoldenrod;
+    font-size: 1em;
+    font-family: cursive, sans-serif;
+    }
+
+.Habilidades{
+    color: palevioletred;
+    font-size: 1em;
+    font-family: monospace,serif;
+    }
+.Debilidadesyfortalezas{
+    color: dodgerblue;
+    font-size: 1em;
+    font-family: cursive,sans-serif;
+    }
+
+.Mihistoriaacadémica{
+    color: purple;
+    font-size: 1em;
+    font-family: cursive, sans-serif;
+    }
+
+.Videoooo{
+    color: deepskyblue;
+    font-size: 1em;
+    font-family: cursive, sans-serif;
+    }
+
+.Siguemeenmisredessociales{
+    color: darkseagreen;
+    font-size: 2em;
+    font-family: cursive, sans-serif;
+    }
+
+
+.a{
+    text-align:left;
+    border:dashed;
+    color:pink;
+}
+
+.b{
+    text-align:center;
+    border: solid;
+    color: palevioletred;
+}
+
+.c{
+    text-align:right;
+    border:double;
+    color: darkseagreen;
+}
+
+.d{
+    text-align:left;
+    border:ridge;
+    color: skyblue;
+}
+.e{
+    text-align:center;
+    border:dotted;
+    color: plum;
+}
+
+.f{
+    text-align:right;
+    border:outset;
+    color:  blueviolet;
+}
